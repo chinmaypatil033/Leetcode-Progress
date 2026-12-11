@@ -18,6 +18,7 @@
 | 485 | Max Consecutive Ones | [View Solution](./0485-max-consecutive-ones) |
 | 509 | Fibonacci Number | [View Solution](./0509-fibonacci-number) |
 | 560 | Subarray Sum Equals K | [View Solution](./0560-subarray-sum-equals-k) |
+| 876 | Middle Of The Linked List | [View Solution](./0876-middle-of-the-linked-list) |
 | 1470 | Shuffle The Array | [View Solution](./1470-shuffle-the-array) |
 | 1480 | Running Sum Of 1D Array | [View Solution](./1480-running-sum-of-1d-array) |
 | 1929 | Concatenation Of Array | [View Solution](./1929-concatenation-of-array) |
@@ -25,15 +26,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0876-middle-of-the-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0876-middle-of-the-linked-list) |
-## Two Pointers
-|  |
-| ------- |
-| [0876-middle-of-the-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0876-middle-of-the-linked-list) |
-<!---LeetCode Topics End-->
