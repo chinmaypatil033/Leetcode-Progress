@@ -7,6 +7,7 @@
 | 14 | Longest Common Prefix | [View Solution](./0014-longest-common-prefix) |
 | 26 | Remove Duplicates From Sorted Array | [View Solution](./0026-remove-duplicates-from-sorted-array) |
 | 49 | Group Anagrams | [View Solution](./0049-group-anagrams) |
+| 53 | Maximum Subarray | [View Solution](./0053-maximum-subarray) |
 | 56 | Merge Intervals | [View Solution](./0056-merge-intervals) |
 | 57 | Insert Interval | [View Solution](./0057-insert-interval) |
 | 74 | Search A 2D Matrix | [View Solution](./0074-search-a-2d-matrix) |
