@@ -11,6 +11,7 @@
 | 56 | Merge Intervals | [View Solution](./0056-merge-intervals) |
 | 57 | Insert Interval | [View Solution](./0057-insert-interval) |
 | 74 | Search A 2D Matrix | [View Solution](./0074-search-a-2d-matrix) |
+| 141 | Linked List Cycle | [View Solution](./0141-linked-list-cycle) |
 | 169 | Majority Element | [View Solution](./0169-majority-element) |
 | 189 | Rotate Array | [View Solution](./0189-rotate-array) |
 | 206 | Reverse Linked List | [View Solution](./0206-reverse-linked-list) |
@@ -28,23 +29,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0141-linked-list-cycle) |
-## Linked List
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0141-linked-list-cycle) |
-## Two Pointers
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0141-linked-list-cycle) |
-## Floyd's Cycle Finding Algorithm
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0141-linked-list-cycle) |
-<!---LeetCode Topics End-->
