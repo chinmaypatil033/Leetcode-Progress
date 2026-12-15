@@ -12,6 +12,7 @@
 | 57 | Insert Interval | [View Solution](./0057-insert-interval) |
 | 74 | Search A 2D Matrix | [View Solution](./0074-search-a-2d-matrix) |
 | 141 | Linked List Cycle | [View Solution](./0141-linked-list-cycle) |
+| 142 | Linked List Cycle Ii | [View Solution](./0142-linked-list-cycle-ii) |
 | 169 | Majority Element | [View Solution](./0169-majority-element) |
 | 189 | Rotate Array | [View Solution](./0189-rotate-array) |
 | 206 | Reverse Linked List | [View Solution](./0206-reverse-linked-list) |
@@ -29,23 +30,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0142-linked-list-cycle-ii](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0142-linked-list-cycle-ii) |
-## Linked List
-|  |
-| ------- |
-| [0142-linked-list-cycle-ii](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0142-linked-list-cycle-ii) |
-## Two Pointers
-|  |
-| ------- |
-| [0142-linked-list-cycle-ii](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0142-linked-list-cycle-ii) |
-## Floyd's Cycle Finding Algorithm
-|  |
-| ------- |
-| [0142-linked-list-cycle-ii](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0142-linked-list-cycle-ii) |
-<!---LeetCode Topics End-->
