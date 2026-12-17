@@ -7,6 +7,7 @@
 | 14 | Longest Common Prefix | [View Solution](./0014-longest-common-prefix) |
 | 26 | Remove Duplicates From Sorted Array | [View Solution](./0026-remove-duplicates-from-sorted-array) |
 | 49 | Group Anagrams | [View Solution](./0049-group-anagrams) |
+| 50 | Powx N | [View Solution](./0050-powx-n) |
 | 53 | Maximum Subarray | [View Solution](./0053-maximum-subarray) |
 | 56 | Merge Intervals | [View Solution](./0056-merge-intervals) |
 | 57 | Insert Interval | [View Solution](./0057-insert-interval) |
@@ -30,15 +31,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0050-powx-n](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0050-powx-n) |
-## Recursion
-|  |
-| ------- |
-| [0050-powx-n](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0050-powx-n) |
-<!---LeetCode Topics End-->
