@@ -31,3 +31,11 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0328-odd-even-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0328-odd-even-linked-list) |
+<!---LeetCode Topics End-->
