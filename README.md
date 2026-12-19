@@ -5,6 +5,7 @@
 | 7 | Reverse Integer | [View Solution](./0007-reverse-integer) |
 | 9 | Palindrome Number | [View Solution](./0009-palindrome-number) |
 | 14 | Longest Common Prefix | [View Solution](./0014-longest-common-prefix) |
+| 19 | Remove Nth Node From End Of List | [View Solution](./0019-remove-nth-node-from-end-of-list) |
 | 26 | Remove Duplicates From Sorted Array | [View Solution](./0026-remove-duplicates-from-sorted-array) |
 | 49 | Group Anagrams | [View Solution](./0049-group-anagrams) |
 | 50 | Powx N | [View Solution](./0050-powx-n) |
@@ -32,15 +33,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0019-remove-nth-node-from-end-of-list) |
-## Two Pointers
-|  |
-| ------- |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0019-remove-nth-node-from-end-of-list) |
-<!---LeetCode Topics End-->
