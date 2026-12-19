@@ -19,6 +19,7 @@
 | 206 | Reverse Linked List | [View Solution](./0206-reverse-linked-list) |
 | 268 | Missing Number | [View Solution](./0268-missing-number) |
 | 283 | Move Zeroes | [View Solution](./0283-move-zeroes) |
+| 328 | Odd Even Linked List | [View Solution](./0328-odd-even-linked-list) |
 | 347 | Top K Frequent Elements | [View Solution](./0347-top-k-frequent-elements) |
 | 485 | Max Consecutive Ones | [View Solution](./0485-max-consecutive-ones) |
 | 509 | Fibonacci Number | [View Solution](./0509-fibonacci-number) |
@@ -31,11 +32,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0328-odd-even-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0328-odd-even-linked-list) |
-<!---LeetCode Topics End-->
