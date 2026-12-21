@@ -13,6 +13,7 @@
 | 56 | Merge Intervals | [View Solution](./0056-merge-intervals) |
 | 57 | Insert Interval | [View Solution](./0057-insert-interval) |
 | 74 | Search A 2D Matrix | [View Solution](./0074-search-a-2d-matrix) |
+| 121 | Best Time To Buy And Sell Stock | [View Solution](./0121-best-time-to-buy-and-sell-stock) |
 | 141 | Linked List Cycle | [View Solution](./0141-linked-list-cycle) |
 | 142 | Linked List Cycle Ii | [View Solution](./0142-linked-list-cycle-ii) |
 | 169 | Majority Element | [View Solution](./0169-majority-element) |
@@ -33,15 +34,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
-<!---LeetCode Topics End-->
