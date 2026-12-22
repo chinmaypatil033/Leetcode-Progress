@@ -19,6 +19,7 @@
 | 169 | Majority Element | [View Solution](./0169-majority-element) |
 | 189 | Rotate Array | [View Solution](./0189-rotate-array) |
 | 206 | Reverse Linked List | [View Solution](./0206-reverse-linked-list) |
+| 234 | Palindrome Linked List | [View Solution](./0234-palindrome-linked-list) |
 | 268 | Missing Number | [View Solution](./0268-missing-number) |
 | 283 | Move Zeroes | [View Solution](./0283-move-zeroes) |
 | 328 | Odd Even Linked List | [View Solution](./0328-odd-even-linked-list) |
@@ -34,23 +35,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0234-palindrome-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0234-palindrome-linked-list) |
-## Two Pointers
-|  |
-| ------- |
-| [0234-palindrome-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0234-palindrome-linked-list) |
-## Stack
-|  |
-| ------- |
-| [0234-palindrome-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0234-palindrome-linked-list) |
-## Recursion
-|  |
-| ------- |
-| [0234-palindrome-linked-list](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0234-palindrome-linked-list) |
-<!---LeetCode Topics End-->
