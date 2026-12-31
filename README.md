@@ -20,6 +20,7 @@
 | 142 | Linked List Cycle Ii | [View Solution](./0142-linked-list-cycle-ii) |
 | 169 | Majority Element | [View Solution](./0169-majority-element) |
 | 189 | Rotate Array | [View Solution](./0189-rotate-array) |
+| 203 | Remove Linked List Elements | [View Solution](./0203-remove-linked-list-elements) |
 | 206 | Reverse Linked List | [View Solution](./0206-reverse-linked-list) |
 | 234 | Palindrome Linked List | [View Solution](./0234-palindrome-linked-list) |
 | 268 | Missing Number | [View Solution](./0268-missing-number) |
@@ -37,15 +38,3 @@
 | 2529 | Maximum Count Of Positive Integer And Negative Integer | [View Solution](./2529-maximum-count-of-positive-integer-and-negative-integer) |
 
 All accepted LeetCode solutions are added automatically.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0203-remove-linked-list-elements](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0203-remove-linked-list-elements) |
-## Recursion
-|  |
-| ------- |
-| [0203-remove-linked-list-elements](https://github.com/chinmaypatil033/Leetcode-Progress/tree/master/0203-remove-linked-list-elements) |
-<!---LeetCode Topics End-->
